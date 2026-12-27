@@ -257,30 +257,18 @@ a {
   box-shadow: 6px 6px 0 var(--green);
   color: var(--cream);
   display: flex;
-  flex-direction: column;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 700;
   height: 6.5rem;
   justify-content: center;
-  line-height: 1;
+  line-height: 1.05;
   position: absolute;
   right: max((100% - 78rem) / 2, 5vw);
   text-align: center;
   top: 3rem;
   transform: rotate(9deg);
   width: 6.5rem;
-}
-
-.hero-badge span {
-  font-size: 0.6rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.hero-badge strong {
-  font-family: var(--serif);
-  font-size: 1.15rem;
-  line-height: 0.95;
-  margin-top: 0.3rem;
 }
 
 /* Angled banner; click or press it to pause */
@@ -762,6 +750,12 @@ a {
 .faq-section {
   background: var(--cream);
   min-height: 55vh;
+  padding-top: 1.5rem;
+}
+
+/* Skills and FAQs share a background, so their paddings would read as one big gap. */
+.skills-section {
+  padding-bottom: 2.5rem;
 }
 
 .contact-card {
